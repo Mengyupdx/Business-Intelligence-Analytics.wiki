@@ -1,1 +1,2 @@
-Welcome to Mengyu's Business-Intelligence-Analytics wiki!
+# Welcome to Mengyu's Business-Intelligence-Analytics wiki! 
+Here you will find the Business Intelligence projects performed by Mengyu or with Mengyu's teammates. A lot of great work, take your time to explore. 
