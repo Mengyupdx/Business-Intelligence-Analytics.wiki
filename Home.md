@@ -1,5 +1,5 @@
 # Welcome to Mengyu's Business-Intelligence-Analytics wiki! 
-## Here you will find the Business Intelligence projects presentation performed by Mengyu in R. 
+Here you will find the Business Intelligence projects presentation performed by Mengyu in R. 
 
 ### 1.Data Warehousing to predict blood donation by Decision Tree in R
 ![](https://github.com/Mengyupdx/Wiki-misc/blob/master/1.jpg)
