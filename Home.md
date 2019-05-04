@@ -9,4 +9,4 @@ Here you will find the Business Intelligence projects presentation performed by 
 ![](https://github.com/Mengyupdx/Wiki-misc/blob/master/2-1.png)
 ![](https://github.com/Mengyupdx/Wiki-misc/blob/master/2-2.jpg)
 
-More coming soon!
+## More coming soon!
