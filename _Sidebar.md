@@ -1,2 +1,2 @@
-Decision Tree repo - Mengyu Li
-https://github.com/AndeyNunes/ETM538W2019/blob/master/final%20project.Rmd
+Decision Tree Repo 
+https://github.com/Mengyupdx/Project-Repos/blob/master/Decision%20tree%20to%20predict%20blood%20donation
