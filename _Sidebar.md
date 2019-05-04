@@ -1,1 +1,1 @@
-[1. Decision Tree Repo](https://github.com/Mengyupdx/Project-Repos/blob/master/Decision%20tree%20to%20predict%20blood%20donation)
+[1. Blood Donation Prediction](https://github.com/Mengyupdx/Business-Intelligence-Analytics/blob/master/Blood%20Donation)
